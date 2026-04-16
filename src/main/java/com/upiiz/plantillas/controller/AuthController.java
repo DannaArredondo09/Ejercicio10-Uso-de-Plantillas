@@ -27,6 +27,11 @@ public class AuthController {
         return "forgot-password";
     }
 
+    @GetMapping("/")
+    public String index() {
+        return "redirect:/auth/login";
+    }
+
 
 
 }
